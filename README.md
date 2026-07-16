@@ -119,24 +119,12 @@ A real-world business workflow application for submitting, reviewing, and managi
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
 
 ## 📫 Connect With Me
 
 <p>
   <strong>LinkedIn:</strong> <a href="www.linkedin.com/in/keoagile-mafora">linkedin</a><br>
   <strong>Email:</strong>keoagilemafora@gmail.com<br>
-  <strong>Portfolio:</strong> <a href="your-portfolio-link">your-portfolio-link</a>
 </p>
 
 ---
