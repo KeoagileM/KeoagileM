@@ -1,134 +1,137 @@
-<h1 align="center">Keoagile Mafora</h1>
-<h3 align="center">💻Junior Software Developer | 🎓Software Development Student </h3>
+# Keoagile Mafora
 
-<p align="center">
-  I'm a passionate aspiring software developer currently studying a Diploma in Information Technology in Software Development. I have experience of creating two software applications that solve different problems in the workplace.
-</p>
+### 💻 Software Development Student | .NET Developer
 
-<p align="center">
-  <a href="www.linkedin.com/in/keoagile-mafora" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-  </a>
-  <a href="keoagilemafora@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email" />
-  </a>
-  <a href="your-portfolio-link" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Coming_Soon-black?style=for-the-badge&logo=vercel" alt="Portfolio" />
-  </a>
-</p>
+Software Development student at **Rosebank College** building applications in **C#**, **ASP.NET Core MVC** and **SQL Server**. I enjoy backend development, database design and business systems, and I mentor first-year students in Java.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/keoagile-mafora)
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:keoagilemafora@gmail.com)
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Diploma in IT (Software Development) student at **Rosebank College**
+- 🎓 Diploma in Information Technology (Software Development) student at **Rosebank College**, expected graduation 2027
 - 💻 Focused on becoming a **C# / .NET Developer**
-- 🗄️ Strong interest in **backend development**, **databases**, and **business systems**
-- 🚀 Currently building **real-world portfolio projects** with **C#**, **ASP.NET Core**, **SQL**, and **Java**
-- 📚 Currently learning **Kotlin**, **PHP**, and **Oracle**
-- 💼 Open to **internships**, **graduate programmes**, and **junior software development opportunities**
+- 🗄️ Strong interest in **backend development**, **databases** and **business systems**
+- 🚀 Building real-world portfolio projects with **C#**, **ASP.NET Core**, **SQL Server** and **Java**
+- 📚 Currently learning **Kotlin**, **PHP** and **Oracle**
+- 💼 Open to **internships**, **graduate programmes** and **junior software development opportunities**
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### Languages
-<p>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</p>
+
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Backend & Frameworks
-<p>
-  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/Entity_Framework_Core-6DB33F?style=for-the-badge&logo=databricks&logoColor=white" alt="Entity Framework Core" />
-</p>
 
-### Databases
-<p>
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
-</p>
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-6DB33F?style=for-the-badge&logoColor=white)
+
+### Databases & Cloud
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Azure SQL](https://img.shields.io/badge/Azure_SQL-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 
 ### Tools & Platforms
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🔹 Cybersecurity Awareness Chatbot *(Featured Project)*
-A chatbot designed to improve general cybersecurity awareness by helping users understand safe online practices, common threats, and basic security concepts.
+### 🔹 Construct360 | Workforce Management System
 
-**Features:**
-- Provides general cybersecurity awareness guidance
-- Explains common online threats in simple terms
-- Helps users understand safe browsing and password practices
-- Designed as an educational and user-friendly security tool
-- Focused on practical, real-world cyber safety awareness
+A workforce management system that digitises employee attendance, leave requests and workplace communication. I work as a **Backend Developer** on the team.
 
-**Tech Used:** ` C# .NET Core / WPF` 
+- Developed backend features in C# and ASP.NET Core MVC
+- ASP.NET Core Web API connecting the application to an Azure SQL cloud database
+- Role-based workflows for **Admin**, **Supervisor** and **Employee** users
+- Database structures for employee records, attendance, leave management and notifications
+- Authentication and user management, including administrator approval of registered users, and QR-based clock-in and clock-out
+
+**Tech Used:** `C#` `ASP.NET Core MVC` `ASP.NET Core Web API` `Kotlin` `Azure SQL`
 
 ---
 
-### 🔹 [Contract Monthly Claim System](https://github.com/yourusername/contract-monthly-claim-system)
-A real-world business workflow application for submitting, reviewing, and managing monthly claims.
+### 🔹 [Monthly Claim System](https://github.com/KeoagileM/MonthlyClaimSystem)
 
-**Features:**
-- Role-based access
-- Claim submission workflow
-- Approval / rejection process
-- Monthly claim summaries
-- Database integration
-- Designed to solve a real business process problem
+A web application that automates lecturer claim submissions and approvals, replacing a manual workflow.
 
-**Tech Used:** `C#` `ASP.NET Core` `SQL Server` `HTML` `CSS` `JavaScript`
+- Role-based authentication for **Lecturers**, **Coordinators**, **Managers** and **HR**
+- Claim submission and approval / rejection workflow
+- Normalised SQL Server database with validation rules that prevent duplicate claims
+- MVC architecture separating business logic, data access and UI
 
+**Tech Used:** `C#` `ASP.NET MVC` `SQL Server` `HTML` `CSS`
 
-**Tech Used:** `C# / JavaScript` `SQL` `Charts / Dashboard UI`
+---
+
+### 🔹 [Cybersecurity Awareness Chatbot](https://github.com/KeoagileM/CybersecurityChatbot)
+
+A desktop chatbot that teaches cybersecurity awareness through interactive conversations.
+
+- Knowledge base covering phishing, password safety and common cyber threats
+- Emotion-aware responses to improve engagement
+- Explains online threats and safe practices in simple terms
+
+**Tech Used:** `C#` `WPF (.NET Core)`
+
+---
+
+### 🔹 PulsePoint | Clinic Management System *(In Development)*
+
+A clinic management system to digitise administrative and clinical workflows. Currently working on application architecture and database design.
+
+---
+
+## 💼 Experience
+
+**Java Programming Tutor | Rosebank College** (February 2025 – Present)
+
+- Mentor first-year students in Java: object-oriented programming, inheritance, interfaces, GUI development and JUnit testing
+- Help students debug code, identify logical errors and improve code structure
+- Explain programming concepts through practical examples and individual learning sessions
 
 ---
 
 ## 📚 Currently Learning
 
-- Android development
-- Kotlin
+- Kotlin and Android development
 - PHP
 - Oracle
 - Full-stack .NET application development
-- Building real-world business systems
 
 ---
 
 ## 🎯 Current Goals
 
-- Build a strong **C# / .NET portfolio**
-- Develop and deploy **real business applications**
-- Improve **Full-stack architecture** and **API development**
-- Strengthen **database design** and **SQL skills**
-- Secure an **internship**, **graduate programme**, or **junior developer role**
+- Build a strong **C# / .NET** portfolio
+- Improve full-stack architecture and **API development**
+- Strengthen **database design** and **SQL** skills
+- Secure an **internship**, **graduate programme** or **junior developer role**
 
 ---
-
 
 ## 📫 Connect With Me
 
-<p>
-  <strong>LinkedIn:</strong> <a href="www.linkedin.com/in/keoagile-mafora">linkedin</a><br>
-  <strong>Email:</strong>keoagilemafora@gmail.com<br>
-</p>
+**LinkedIn:** [linkedin.com/in/keoagile-mafora](https://www.linkedin.com/in/keoagile-mafora)
+**Email:** [keoagilemafora@gmail.com](mailto:keoagilemafora@gmail.com)
 
----
-
-<p align="center">
-  <strong>💼 Open to internships, graduate programmes, and junior software development opportunities.</strong>
-</p>
+**💼 Open to internships, graduate programmes and junior software development opportunities.**
